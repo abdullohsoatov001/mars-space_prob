@@ -1,0 +1,164 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    list-style: none;
+    text-decoration: none;
+}
+
+body {
+    font-family: "Roboto", sans-serif;
+}
+
+.container {
+    width: 1350px;
+    margin: auto;
+}
+
+.pp {
+    font-size: 36px;
+    font-weight: 700;
+    color: #424242;
+}
+
+.ozb {
+    gap: 10px;
+    display: flex;
+    align-items: center;
+}
+
+nav {
+    padding-top: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+#bb{
+    margin-top: 40px;
+}
+#mm{
+    margin-top: 100px;
+}
+.mm {
+    border-bottom: 2px solid#DEDBDB;
+    margin-top: 40px;
+}
+
+.mars {
+    background-color: #FFFFFF;
+    border-top-left-radius: 50px;
+    border-top-right-radius: 50px;
+    border: 1px solid #DEDBDB;
+    width: 650px;
+    display: flex;
+    margin: auto;
+    margin-top: 50px;
+    padding: 50px 0px;
+}
+
+.vv {
+    color: #F0400F;
+    font-size: 24px;
+    font-weight: 700;
+
+}
+
+.off {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.container2 {
+    width: 521px;
+    margin: auto;
+}
+
+.mars_ {
+    display: flex;
+    justify-content: space-between;
+}
+
+.zz {
+    color: #0E0D5D;
+    font-size: 48px;
+    font-weight: 700;
+    padding-top: 130px;
+    text-align: center;
+}
+
+.oqi {
+    background-color: #F5F5F5;
+    width: 533px;
+    padding: 15px 6px;
+    border-radius: 30px;
+    display: flex;
+    gap: 80px;
+    align-items: center;
+    margin-top: 20px;
+
+}
+
+.cc {
+    background-color: #FFFFFF;
+    font-size: 28px;
+    color: #000000;
+    width: 255px;
+    padding: 10px 0px;
+    border-radius: 30px;
+    text-align: center;
+}
+
+.oo {
+    font-size: 28px;
+    font-weight: 500;
+    color: #757575;
+}
+
+input {
+    color: #757575B2;
+    font-size: 24px;
+    width: 100%;
+    padding: 20px 0px;
+    border: 1px solid#75757530;
+    border-radius: 20px;
+    margin-top: 40px;
+
+}
+
+label {
+    margin-top: 20px;
+}
+
+.qw {
+    color: #000000A3;
+    font-size: 24px;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.qww {
+    color: red;
+    font-size: 24px;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.btn {
+    color: #FFFFFF;
+    font-size: 24px;
+    font-weight: 700;
+    background-color: #F69E86;
+    border: none;
+    border-radius: 20px;
+    padding: 17px 20px;
+    margin-top: 20px;
+
+}
+
+.btn_ {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 50px;
+}
+#xx{
+    padding: 60px;
+}
